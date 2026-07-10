@@ -1,0 +1,14 @@
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.AssemblyInfoInputs.cache
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.AssemblyInfo.cs
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.csproj.CoreCompileInputs.cache
+C:\Users\hopbq\Documents\Mang_array\bin\Debug\net10.0\Mang_array.exe
+C:\Users\hopbq\Documents\Mang_array\bin\Debug\net10.0\Mang_array.deps.json
+C:\Users\hopbq\Documents\Mang_array\bin\Debug\net10.0\Mang_array.runtimeconfig.json
+C:\Users\hopbq\Documents\Mang_array\bin\Debug\net10.0\Mang_array.dll
+C:\Users\hopbq\Documents\Mang_array\bin\Debug\net10.0\Mang_array.pdb
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.dll
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\refint\Mang_array.dll
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.pdb
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.genruntimeconfig.cache
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\ref\Mang_array.dll
