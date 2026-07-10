@@ -12,3 +12,4 @@ C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\refint\Mang_array.dll
 C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.pdb
 C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.genruntimeconfig.cache
 C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\ref\Mang_array.dll
+C:\Users\hopbq\Documents\Mang_array\obj\Debug\net10.0\Mang_array.sourcelink.json

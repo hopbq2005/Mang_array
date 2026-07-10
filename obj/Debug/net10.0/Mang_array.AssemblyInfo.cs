@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mang_array")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86a62508b143b2ac59c72e71754320714098eb2d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mang_array")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mang_array")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
